@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Rack Report: projects map</title>
+  <meta name="description" content="A map of major new and planned U.S. data center projects.">
+  <link rel="stylesheet" href="assets/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">The Rack Report</a>
+      <nav>
+        <a href="index.html">News</a>
+        <a href="projects.html" class="active">Projects map</a>
+        <a href="learn.html">How it works</a>
+      </nav>
+    </div>
+  </header>
+  <div class="paused"><div class="wrap">Updates are paused for now. This is a saved copy<span id="asof"></span>.</div></div>
+
+  <main class="wrap">
+    <section class="intro">
+      <h1>Data center projects map</h1>
+      <p class="lede">Where new data centers are being announced, built and switched on. Pins mark the town or county, not the exact site.</p>
+      <p class="meta" id="updated">Loading…</p>
+    </section>
+
+    <div id="map"></div>
+    <div class="legend">
+      <span id="counts"></span>
+    </div>
+
+    <section class="controls">
+      <input id="q" type="search" placeholder="Search projects, companies, places" autocomplete="off">
+      <div class="row">
+        <select id="status">
+          <option value="">All stages</option>
+          <option value="Announced">Announced</option>
+          <option value="Under construction">Under construction</option>
+          <option value="Operational">Operational</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="list"></section>
+    <p class="empty" id="empty" hidden></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>The Rack Report is a personal project. Project details come from public reporting and may be out of date.</p>
+      <p>Map tiles and data from OpenStreetMap contributors.</p>
+    </div>
+  </footer>
+
+  <script src="assets/leaflet/leaflet.js"></script>
+  <script src="assets/app.js"></script>
+  <script src="assets/projects.js"></script>
+</body>
+</html>

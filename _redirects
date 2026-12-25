@@ -1,0 +1,3 @@
+/radar /projects.html 301
+/atlas /projects.html 301
+/projects/* /projects.html 302
